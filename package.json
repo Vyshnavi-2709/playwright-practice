@@ -1,0 +1,23 @@
+{
+  "name": "playwright-practice",
+  "version": "1.0.0",
+  "description": "My Playwright automation practice project using TypeScript",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vyshnavi-2709/playwright-practice.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Vyshnavi-2709/playwright-practice/issues"
+  },
+  "homepage": "https://github.com/Vyshnavi-2709/playwright-practice#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11"
+  }
+}
